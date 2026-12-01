@@ -50,7 +50,7 @@ This repository contains all 10 practical lab assignments completed for the **Py
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/Sachit199/python-for-programming.git
-   cd Python
+   cd python-for-programming
    ```
 
 2. **Install dependencies:**
